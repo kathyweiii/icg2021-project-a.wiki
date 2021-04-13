@@ -1,12 +1,11 @@
-1. Car
-1.1 set car
-Add wheels on a car and tag all wheels as "wheel", which would be used at parking.
+<h1>1. Car</h1>
+<h2>1.1 set car</h2>
+Add wheels on a car and tag all wheels as "wheel", which would be used at parking.  
 Add CarEntity, Rigidbody2D, Polygon Collider2D on the car.
 
-1.2 CarEntity 
-To make the control of car more smoothly and feel more real, we add 
+<h2>1.2 CarEntity </h2>
+To make the control of car more smoothly and feel more real, we add the code below.
 ```C#
-
         // 沒有按左右的時候，車慢慢回正
         if(!(Input.GetKey(KeyCode.RightArrow) | Input.GetKey(KeyCode.LeftArrow))){
             if(Mathf.Abs(m_FrontWheelAngle) < 0.05){
@@ -23,5 +22,6 @@ To make the control of car more smoothly and feel more real, we add
 ```
 
 
-2.
+<h1>2.road-block</h1>
+
  
