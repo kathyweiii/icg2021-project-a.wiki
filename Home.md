@@ -1,6 +1,5 @@
-<h1>1. Car</h1>
-<h2>1.1 set car</h2>
-Add wheels on a car and tag all wheels as "wheel", which would be used at parking.  
+#1. Car#1.1 set car</h2>
+Add wheels on a car and tag all wheels as "wheel", which would be used at parking.
 Add CarEntity, Rigidbody2D, Polygon Collider2D on the car.
 
 <h2>1.2 CarEntity </h2>
