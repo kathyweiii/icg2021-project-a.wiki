@@ -5,7 +5,7 @@ Add CarEntity, Rigidbody2D, Polygon Collider2D on the car.
 
 1.2 CarEntity 
 To make the control of car more smoothly and feel more real, we add 
-'''C#
+```C#
 
         // 沒有按左右的時候，車慢慢回正
         if(!(Input.GetKey(KeyCode.RightArrow) | Input.GetKey(KeyCode.LeftArrow))){
@@ -20,7 +20,7 @@ To make the control of car more smoothly and feel more real, we add
             }
             
             UpdateWheels();
-'''
+```
 
 
 2.
